@@ -1,0 +1,21 @@
+{
+  "name": "challege",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress open --browser chrome --e2e"
+  },
+  "keywords": [
+    "cypress",
+    "testing",
+    "javascript"
+  ],
+  "author": "kendell rodriguez",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "cypress": "^13.16.1",
+    "cypress-drag-drop": "^1.1.1",
+    "cypress-file-upload": "^5.0.8"
+  }
+}
