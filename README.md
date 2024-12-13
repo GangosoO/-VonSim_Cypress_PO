@@ -21,9 +21,9 @@ Abrimos Consola y Colocamos
 
 1 - En la Parte Superior Izquierda se encuentra un Folder llamado Cypress y dentro otro Folder llamado (cypress/e2e) dentro se encontraran todos los casos de pruebas 
 
-![Reference Image](imagenes/cypress.png) 
+![Reference Image](Imagenes/cypress.png) 
 
-![Reference Image](imagenes/e2e.png)
+![Reference Image](Imagenes/e2e.png)
 
 2 - Para Correr Pruebas UI Colocamos el Siguiente Comando
 
@@ -31,17 +31,17 @@ Abrimos Consola y Colocamos
 
 esto nos abrira el enlace de Prueba UI
 
-![Reference Image](imagenes/UI.png) 
+![Reference Image](Imagenes/UI.png) 
 
-![Reference Image](imagenes/Spec.png) 
+![Reference Image](Imagenes/Spec.png) 
 
-![Reference Image](imagenes/PRUEBA.png) 
+![Reference Image](Imagenes/Spec.png) 
 
  # 5.- Cambiar el Ambiente 💼
 
 Se le da Click en Cypress.config.js 
 
- ![Reference Image](imagenes/baseUrl.png)
+ ![Reference Image](Imagenes/baseUrl.png)
 
 Buscamos 
 
@@ -53,9 +53,9 @@ se pueden cambiar por el ambiente deseado
 
  En la Parte Superior Izquierda se encuentra un Folder llamado Cypress y dentro otro Folder llamado (Support/POM) dentro se encontraran todos los datos de Prueba dependiendo Funcionalidad 
  
-![Reference Image](imagenes/pom.png)
+![Reference Image](Imagenes/pom.png)
 
-![Reference Image](imagenes/PAGE.png)
+![Reference Image](Imagenes/PAGE.png)
 
-![Reference Image](imagenes/DATOS.png)
+![Reference Image](Imagenes/DATOS.png)
 
