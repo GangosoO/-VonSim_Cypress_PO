@@ -35,7 +35,7 @@ esto nos abrira el enlace de Prueba UI
 
 ![Reference Image](Imagenes/Spec.png) 
 
-![Reference Image](Imagenes/Spec.png) 
+![Reference Image](Imagenes/PRUEBA.png) 
 
  # 5.- Cambiar el Ambiente 💼
 
