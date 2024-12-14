@@ -134,7 +134,7 @@ class Ejercicio1 {
     this.get.pantallaBUTTON3().contains('%$!&');
   }
   VERpantalla4() {
-    this.get.pantallaBUTTON4().contains('vonsim');
+    this.get.pantallaBUTTON4().contains('Vvonsim');
   }
 }
 

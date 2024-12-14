@@ -122,7 +122,7 @@ describe("Challege 1", () => {
     ejercicio1.VERpantalla3()
   });
 
-  it.only("Challenge 01 | TC 5 | Ingresar Variable en Texto para imprimir en un solo paso modificando el AL ", () => {
+  it("Challenge 01 | TC 5 | Ingresar Variable en Texto para imprimir en un solo paso modificando el AL ", () => {
 
     cy.visit('/');
     ejercicio1.LimpiarED1('{selectall}{backspace}')
