@@ -1,6 +1,6 @@
 import { ejercicio3 } from "../support/POM/ejercicio.3.page";
 
-ejercicio3
+
 
 const texto = 'ORG 1000h\ntexto DB ?\nORG 2000h\nMOV AL, 0\nMOV BX, OFFSET texto\nR:INT 6\nCMP BYTE PTR [BX], 0Ah\nJZ F\nINC AL\nJC O\nINC BX\nJMP R\nF: MOV BX, OFFSET texto\nINT 7\nO: MOV AL, 255\nJMP F\nHLT\nEND'
 const texto2 = 'ORG 1000h\ntexto DB "Vvonsim"\nORG 2000h\nMOV AL, 0\nMOV BX, OFFSET texto\nR:INT 6\nCMP BYTE PTR [BX], 0Ah\nJZ F\nINC AL\nJC O\nINC BX\nJMP R\nF: MOV BX, OFFSET texto\nINT 7\nO: MOV AL, 255\nJMP F\nHLT\nEND'
